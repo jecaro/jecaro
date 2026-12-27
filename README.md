@@ -64,7 +64,6 @@ I maintain a few packages in
   transcription of an Explosions in the Sky adaptation.
 
 <p align="center">
-<img height="180em" src="./profile/stats.svg" align = "center"/>
 <img height="180em" src="./profile/top-langs.svg" align = "center"/>
 </p>
 

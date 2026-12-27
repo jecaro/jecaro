@@ -15,13 +15,6 @@ jobs:
     steps:
       - uses: actions/checkout@v7
 
-      - name: Generate stats card
-        uses: readme-tools/github-readme-stats-action@v2
-        with:
-          card: stats
-          options: username=${{ github.repository_owner }}&show_icons=true&theme=transparent
-          token: ${{ secrets.GITHUB_TOKEN }}
-
       - name: Generate top languages card
         uses: readme-tools/github-readme-stats-action@v2
         with:
